@@ -1,3 +1,0 @@
-../Src/systick.c:30:6:SysTick_Handler	1
-../Src/systick.c:35:6:systick_Init	1
-../Src/systick.c:42:6:delay_ms	2
